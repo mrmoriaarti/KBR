@@ -1,0 +1,13 @@
+# Для запуску та тестування на ПК:
+kivy==2.3.0
+kivymd==1.2.0
+pillow
+
+# Для сканування номера з веб-камери (desktop-версія):
+opencv-python>=4.8
+easyocr>=1.7
+
+# sqlite3 — вбудований у стандартну бібліотеку Python (окремо не ставиться).
+#
+# Для збірки APK додатково потрібен buildozer (тільки на Linux/WSL/macOS):
+#   pip install buildozer cython
